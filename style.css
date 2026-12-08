@@ -18,6 +18,7 @@ h1{font-size:clamp(2rem,5.6vw,3.8rem);font-weight:800}
 .footer a{color:#fff}
 .foot-in{max-width:1140px;margin:0 auto}
 @media(min-width:760px){.designs{grid-template-columns:1fr 1fr}}
+@media(max-width:759px){.footer a{display:inline-flex;align-items:center;min-height:44px}}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -38,9 +39,7 @@ section{scroll-margin-top:96px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--blue);transition:transform .3s ease;flex:none}
 .faq[open ] summary::after{transform:rotate(45deg)}
-.faq[open ] .faq-body{animation:faqin .35s ease}
 .faq-body p{margin:0;padding:0 4px 18px;max-width:68ch}
-@keyframes faqin{from{transform:translateY(-8px)}to{transform:none}}
 table.sizes{border-collapse:collapse;width:100%;min-width:280px}
 table.sizes th,table.sizes td{padding:10px 14px;text-align:left;border-bottom:1px solid #c9d6e6}
 table.sizes thead th{background:var(--deep);color:#fff}
@@ -55,4 +54,3 @@ table.sizes thead th{background:var(--deep);color:#fff}
 .customise{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .customise li{padding:10px 14px;background:var(--mist);font-weight:600}
 .credit{font-weight:700}
-@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
