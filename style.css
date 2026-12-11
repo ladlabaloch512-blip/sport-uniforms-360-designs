@@ -65,3 +65,11 @@ table.sizes thead th{background:var(--deep);color:#fff}
 @media(max-width:640px){
 .header img{width:min(180px,70vw)}
 }
+
+/* One design only (Snow's order 2026-12-11): single store entry. */
+.designs-one{grid-template-columns:1fr}
+@media(min-width:760px){
+.designs-one .design{display:grid;grid-template-columns:1.35fr 1fr}
+.designs-one .design img{height:100%}
+.designs-one .d-txt{display:flex;flex-direction:column;justify-content:center}
+}
