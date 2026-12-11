@@ -73,3 +73,16 @@ table.sizes thead th{background:var(--deep);color:#fff}
 .designs-one .design img{height:100%}
 .designs-one .d-txt{display:flex;flex-direction:column;justify-content:center}
 }
+
+/* Two versions of the one design (Snow's order 2026-12-11): A clean
+   picture cards, B prices under the picture. Soft shapes to match. */
+.designs-two{grid-template-columns:1fr}
+.designs-two .design{border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(10,35,60,.14)}
+.designs-two .design img{aspect-ratio:16/10}
+.designs-two .viewline{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;background:var(--blue);color:#fff;border-radius:999px}
+.btn{border-radius:999px}
+@media(min-width:760px){
+.designs-two{grid-template-columns:1fr 1fr}
+.designs-two .design:last-child{grid-column:auto;display:block}
+.designs-two .design:last-child img{height:auto}
+}
